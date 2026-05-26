@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_mtom">
+    <sc_cat_item_user_criteria_mtom action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Vendor Details">cd909bb1c34dc3904b15f3ddd40131c3</sc_cat_item>
+        <sys_class_name>sc_cat_item_user_criteria_mtom</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-26 04:47:11</sys_created_on>
+        <sys_id>b40fab82c30187904b15f3ddd40131d6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Vendor Details.Any User</sys_name>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name>sc_cat_item_user_criteria_mtom_b40fab82c30187904b15f3ddd40131d6</sys_update_name>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-26 04:47:11</sys_updated_on>
+        <user_criteria display_value="Any User">fb1166d64fff0200086eeed18110c7ab</user_criteria>
+    </sc_cat_item_user_criteria_mtom>
+</record_update>

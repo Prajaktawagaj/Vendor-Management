@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
     <question_choice action="INSERT_OR_UPDATE">
         <inactive>false</inactive>
+        <misc>0</misc>
         <order>100</order>
         <published_ref/>
         <question display_value="Approval Status">1eca8c8ac3c107904b15f3ddd401315d</question>
+        <rec_misc>0</rec_misc>
         <sys_class_name>question_choice</sys_class_name>
         <sys_created_by>prajakta</sys_created_by>
         <sys_created_on>2026-05-25 12:11:03</sys_created_on>
