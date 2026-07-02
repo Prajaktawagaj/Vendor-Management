@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="5550fa31c349c3904b15f3ddd401317d" label="vendor" max_length="40" name="x_1904646_vendor_0_vendor" type="collection">
+        <element label="Vendor Manager" max_length="32" name="vendor_manager" reference="sys_user" reference_qual="last_nameINAnglin,Leboeuf,Marso,Tuter,Humble^EQ" reference_qual_condition="last_nameINAnglin,Leboeuf,Marso,Tuter,Humble^EQ" type="reference"/>
+        <element label="Vendor Name" mandatory="true" max_length="40" name="vendor_name" type="string"/>
+        <element label="Remarks" max_length="40" name="remarks" type="string"/>
+        <element label="Start Date" max_length="40" name="start_date" type="glide_date"/>
+        <element label="Contact Email" mandatory="true" max_length="40" name="contact_email" type="string"/>
+        <element label="Vendor Code" max_length="40" name="vendor_code" type="string"/>
+        <element label="Expiry Date" max_length="40" name="expiry_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Active" max_length="40" name="active" read_only="true" type="boolean"/>
+        <element label="Contact Phone" max_length="40" name="contact_phone" type="phone_number_e164"/>
+        <element label="Vendor Contact" max_length="40" name="vendor_contact" type="phone_number_e164"/>
+        <element choice="1" label="Approval Status" max_length="40" name="approval_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Rejected" sequence="2" value="rejected"/>
+                <element inactive_on_update="false" label="Approved" sequence="1" value="approved"/>
+                <element inactive_on_update="false" label="Requested" sequence="0" value="requested"/>
+            </choice>
+        </element>
+        <element choice="3" default="services" label="Vendor Type" max_length="40" name="vendor_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Consultant" sequence="2" value="consultant"/>
+                <element inactive_on_update="false" label="Goods" sequence="1" value="goods"/>
+                <element inactive_on_update="false" label="Services" sequence="0" value="services"/>
+            </choice>
+        </element>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element choice="1" label="State" max_length="40" name="state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Approval" sequence="2" value="approval"/>
+                <element inactive_on_update="false" label="Rejected" sequence="4" value="rejected"/>
+                <element inactive_on_update="false" label="Renewal Requested" sequence="6" value="renewal_requested"/>
+                <element inactive_on_update="false" label="Draft" sequence="0" value="draft"/>
+                <element inactive_on_update="false" label="Expired" sequence="5" value="expired"/>
+                <element inactive_on_update="false" label="Active" sequence="3" value="active"/>
+                <element inactive_on_update="false" label="Pending" sequence="1" value="pending"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

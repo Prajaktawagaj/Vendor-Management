@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>Expiry Date must be greater than or equal to Start Date. </description>
+        <field>expiry_date</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Vendor start-end date validation</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    // In catalog, use g_form.getValue with exact variable name
+    var st = g_form.getValue('start_date');
+    var ed = newValue; // use newValue directly instead of g_form.getValue
+
+    if (!st || !ed) {
+        return;
+    }
+
+    // Convert to Date objects
+    var startDate = new Date(st);
+    var expiryDate = new Date(ed);
+
+    if (expiryDate <= startDate) {
+        g_form.addErrorMessage('Expiry Date must be greater than Start Date.');
+        g_form.showFieldMsg('expiry_date', 'Must be greater than Start Date.', 'error');
+        g_form.setValue('expiry_date', ''); // clear the field
+    } else {
+        g_form.clearMessages();
+        g_form.hideFieldMsg('expiry_date');
+    }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 09:48:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>68750bbec349cb904b15f3ddd401317e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Vendor start-end date validation</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name>sys_script_client_68750bbec349cb904b15f3ddd401317e</sys_update_name>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 10:17:22</sys_updated_on>
+        <table>x_1904646_vendor_0_vendor</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>
