@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="DELETE">
+        <action_name>request_renewal</action_name>
+        <active>true</active>
+        <client>false</client>
+        <client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+        <comments/>
+        <condition>current.state == 'expired' || current.state == 'active'</condition>
+        <form_action>true</form_action>
+        <form_button>true</form_button>
+        <form_button_v2>false</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>true</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style/>
+        <format_for_configurable_workspace>false</format_for_configurable_workspace>
+        <hint/>
+        <isolate_script>false</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>Request Renewal</name>
+        <onclick/>
+        <order>200</order>
+        <script><![CDATA[function requestRenewal() {
+	var gr = new GlideRecord('x_1904646_vendor_0_vendor');
+	gr.get(current.sys_id);
+	gr.setValue('state', 'Renewal Requested');
+	gr.update();
+
+	gs.addInfoMessage('Renewal request submitted. Awaiting admin approval.');
+	action.setRedirectURL(current);
+}]]></script>
+        <show_insert>true</show_insert>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-27 11:45:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f4a69a2ac3054b904b15f3ddd40131da</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Request Renewal</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name>sys_ui_action_f4a69a2ac3054b904b15f3ddd40131da</sys_update_name>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 05:51:33</sys_updated_on>
+        <table>x_1904646_vendor_0_vendor</table>
+        <ui11_compatible>true</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</application>
+        <file_path/>
+        <instance_id>c942d9c91b82f1d8c84543f4bd4bcb71</instance_id>
+        <instance_name>dev191685</instance_name>
+        <name>sys_ui_action_f4a69a2ac3054b904b15f3ddd40131da</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_ui_action"&gt;&lt;sys_ui_action action="INSERT_OR_UPDATE"&gt;&lt;action_name&gt;request_renewal&lt;/action_name&gt;&lt;active&gt;true&lt;/active&gt;&lt;client&gt;false&lt;/client&gt;&lt;client_script_v2&gt;&lt;![CDATA[function onClick(g_form) {
+
+}]]&gt;&lt;/client_script_v2&gt;&lt;comments/&gt;&lt;condition&gt;current.state == 'expired' || current.state == 'active'&lt;/condition&gt;&lt;form_action&gt;true&lt;/form_action&gt;&lt;form_button&gt;true&lt;/form_button&gt;&lt;form_button_v2&gt;false&lt;/form_button_v2&gt;&lt;form_context_menu&gt;false&lt;/form_context_menu&gt;&lt;form_link&gt;true&lt;/form_link&gt;&lt;form_menu_button_v2&gt;false&lt;/form_menu_button_v2&gt;&lt;form_style/&gt;&lt;format_for_configurable_workspace&gt;false&lt;/format_for_configurable_workspace&gt;&lt;hint/&gt;&lt;isolate_script&gt;false&lt;/isolate_script&gt;&lt;list_action&gt;false&lt;/list_action&gt;&lt;list_banner_button&gt;false&lt;/list_banner_button&gt;&lt;list_button&gt;false&lt;/list_button&gt;&lt;list_choice&gt;false&lt;/list_choice&gt;&lt;list_context_menu&gt;false&lt;/list_context_menu&gt;&lt;list_link&gt;false&lt;/list_link&gt;&lt;list_save_with_form_button&gt;false&lt;/list_save_with_form_button&gt;&lt;list_style/&gt;&lt;messages/&gt;&lt;name&gt;Request Renewal&lt;/name&gt;&lt;onclick/&gt;&lt;order&gt;200&lt;/order&gt;&lt;script&gt;&lt;![CDATA[function requestRenewal() {
+	var gr = new GlideRecord('x_1904646_vendor_0_vendor');
+	gr.get(current.sys_id);
+	gr.setValue('state', 'Renewal Requested');
+	gr.update();
+
+	gs.addInfoMessage('Renewal request submitted. Awaiting admin approval.');
+	action.setRedirectURL(current);
+}]]&gt;&lt;/script&gt;&lt;show_insert&gt;true&lt;/show_insert&gt;&lt;show_multiple_update&gt;false&lt;/show_multiple_update&gt;&lt;show_query&gt;false&lt;/show_query&gt;&lt;show_update&gt;true&lt;/show_update&gt;&lt;sys_class_name&gt;sys_ui_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;prajakta&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-27 11:45:33&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;f4a69a2ac3054b904b15f3ddd40131da&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name&gt;Request Renewal&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Vendor Management" source="x_1904646_vendor_0"&gt;dcae627dc309c3904b15f3ddd4013132&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Vendor Management"&gt;dcae627dc309c3904b15f3ddd4013132&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_action_f4a69a2ac3054b904b15f3ddd40131da&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;prajakta&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-28 05:51:33&lt;/sys_updated_on&gt;&lt;table&gt;x_1904646_vendor_0_vendor&lt;/table&gt;&lt;ui11_compatible&gt;true&lt;/ui11_compatible&gt;&lt;ui16_compatible&gt;false&lt;/ui16_compatible&gt;&lt;/sys_ui_action&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-773530809</payload_hash>
+        <record_name>Request Renewal</record_name>
+        <reverted_from/>
+        <source>5cae627dc309c3904b15f3ddd401313b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 05:51:33</sys_created_on>
+        <sys_id>03e01a32c3c1cb904b15f3ddd401314c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e6d2357ba0000001</sys_recorded_at>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 05:51:33</sys_updated_on>
+        <type>UI Action</type>
+        <update_guid>43e0d63202c1cb90108e0f889594bf6b</update_guid>
+        <update_guid_history>43e0d63202c1cb90108e0f889594bf6b:-773530809,5ba09afe9281cb90be4677d88e599fc0:1718030996,14a0d6fe3381cb90070fee01b15ad1fc:19821329,b140dabecb81cb90f725959c287701d7:1718030996,4358122e13054b900880cb76966c2b80:1959868435</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 05:51:55</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_action">sys_ui_action</sys_db_object>
+        <sys_id>9d96b7e127534305a6a0f7e9fad5bd39</sys_id>
+        <sys_metadata>f4a69a2ac3054b904b15f3ddd40131da</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Request Renewal</sys_name>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_parent display_value="vendor">5550fa31c349c3904b15f3ddd401317d</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_scope_delete display_value="">17e59e821b284a059d0effb708c81739</sys_scope_delete>
+        <sys_update_name>sys_ui_action_f4a69a2ac3054b904b15f3ddd40131da</sys_update_name>
+        <sys_update_version display_value="sys_ui_action_f4a69a2ac3054b904b15f3ddd40131da">03e01a32c3c1cb904b15f3ddd401314c</sys_update_version>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 05:51:55</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

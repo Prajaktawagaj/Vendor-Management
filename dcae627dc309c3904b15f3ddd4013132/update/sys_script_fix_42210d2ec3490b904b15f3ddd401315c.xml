@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_fix">
+    <sys_script_fix action="INSERT_OR_UPDATE">
+        <before>false</before>
+        <description/>
+        <name>Date Test</name>
+        <record_for_rollback>true</record_for_rollback>
+        <script><![CDATA[var gd = new GlideDate('2026-05-28');
+gs.print('gd : ' + gd);
+var ad = new GlideDate('2026-05-30');
+gs.print('ad : ' + ad);
+var duration = GlideDate.subtract(gd, ad);
+var result = duration.getDayPart();
+gs.print('Res : '+ result);]]></script>
+        <sys_class_name>sys_script_fix</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-27 05:25:26</sys_created_on>
+        <sys_id>42210d2ec3490b904b15f3ddd401315c</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Date Test</sys_name>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name>sys_script_fix_42210d2ec3490b904b15f3ddd401315c</sys_update_name>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:27</sys_updated_on>
+        <unloadable>false</unloadable>
+    </sys_script_fix>
+</record_update>

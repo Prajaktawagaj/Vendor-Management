@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_1904646_vendor_0_vendor">x_1904646_vendor_0_vendor</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>VEN</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-25 05:34:53</sys_created_on>
+        <sys_id>fd503e31c349c3904b15f3ddd4013134</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>VEN</sys_name>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name>sys_number_fd503e31c349c3904b15f3ddd4013134</sys_update_name>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-25 05:34:53</sys_updated_on>
+    </sys_number>
+</record_update>

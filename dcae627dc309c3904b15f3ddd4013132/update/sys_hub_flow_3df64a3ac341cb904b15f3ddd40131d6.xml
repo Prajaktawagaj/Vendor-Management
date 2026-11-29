@@ -1,0 +1,1521 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=7746000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>vendor_renewal_request</internal_name>
+        <label_cache>[{"name":"Updated_1.current.expiry_date","label":"Trigger - Record Updated➛vendor Record➛Expiry Date","reference":"","reference_display":"Expiry Date","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1904646_vendor_0_vendor","column_name":"expiry_date","usedInstances":{"f4ea866f-c310-4b91-b4f3-e67f256a036b":[null]}},{"name":"Updated_1.current.vendor_name","label":"Trigger - Record Updated➛vendor Record➛Vendor Name","reference":"","reference_display":"Vendor Name","type":"string","base_type":"string","parent_table_name":"x_1904646_vendor_0_vendor","column_name":"vendor_name","usedInstances":{"f4ea866f-c310-4b91-b4f3-e67f256a036b":[null],"32e34af0-4c63-4c50-9c1e-88a9e1c34698":[null]}},{"name":"Updated_1.current.contact_email","label":"Trigger - Record Updated➛vendor Record➛Contact Email","reference":"","reference_display":"Contact Email","type":"string","base_type":"string","parent_table_name":"x_1904646_vendor_0_vendor","column_name":"contact_email","usedInstances":{"f4ea866f-c310-4b91-b4f3-e67f256a036b":["ah_to"],"32e34af0-4c63-4c50-9c1e-88a9e1c34698":["ah_to"]}},{"name":"6b652ddf-238c-41ec-a571-756ec477f1ec.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"c411caf6-33fd-43d3-9af0-801f4e51b61e":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Updated_1.current.vendor_manager","label":"Trigger - Record Updated➛vendor Record➛Vendor Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1904646_vendor_0_vendor","column_name":"vendor_manager","usedInstances":{"6b652ddf-238c-41ec-a571-756ec477f1ec":["approval_conditions"]}},{"name":"Updated_1.current","label":"Trigger - Record Updated➛vendor Record","reference":"x_1904646_vendor_0_vendor","reference_display":"vendor","type":"reference","base_type":"reference","usedInstances":{"6b652ddf-238c-41ec-a571-756ec477f1ec":["record"],"49a88365-b88c-44ee-8f6b-60ee86d2a86f":["record"],"dc9398ae-e30d-46bb-9fbc-fbcd75ebf4f2":["record"],"e59106bd-742d-4d9c-8895-7fc9520754f1":["record"],"f4ea866f-c310-4b91-b4f3-e67f256a036b":[null]},"attributes":{}}]</label_cache>
+        <master_snapshot>fab7dabec3c1cb904b15f3ddd4013134</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Vendor Renewal Request </name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>7984263ec345cb904b15f3ddd4013136</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 05:08:02</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3df64a3ac341cb904b15f3ddd40131d6</sys_id>
+        <sys_mod_count>58</sys_mod_count>
+        <sys_name>Vendor Renewal Request </sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name>sys_hub_flow_3df64a3ac341cb904b15f3ddd40131d6</sys_update_name>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:14</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>1a84263ec345cb904b15f3ddd40131d8</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=3df64a3ac341cb904b15f3ddd40131d6"/>
+    <sys_variable_value action="delete_multiple" query="document_key=3df64a3ac341cb904b15f3ddd40131d6"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1904646_vendor_0_vendor">state=renewal_requested<item display_value="Renewal Requested" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="renewal_requested"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>false</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:17:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7984263ec345cb904b15f3ddd4013136</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:12</sys_updated_on>
+        <table>x_1904646_vendor_0_vendor</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>3df64a3ac341cb904b15f3ddd40131d6</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:17:12</sys_created_on>
+        <sys_id>7584263ec345cb904b15f3ddd4013137</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:12</sys_updated_on>
+        <trigger display_value="">7984263ec345cb904b15f3ddd4013136</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=3df64a3ac341cb904b15f3ddd40131d6^sys_idNOT IN7584263ec345cb904b15f3ddd4013137"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=3df64a3ac341cb904b15f3ddd40131d6"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=3df64a3ac341cb904b15f3ddd40131d6^sys_idNOT INf5f68efac341cb904b15f3ddd401319e"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>3df64a3ac341cb904b15f3ddd40131d6</id>
+        <name>Vendor Renewal Request </name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 05:08:03</sys_created_on>
+        <sys_id>f5f68efac341cb904b15f3ddd401319e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 05:08:03</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=f5f68efac341cb904b15f3ddd401319e"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=3df64a3ac341cb904b15f3ddd40131d6^sys_idNOT IN6463de76c3c1cb904b15f3ddd40131da,706312b6c3c1cb904b15f3ddd4013179,f86312b6c3c1cb904b15f3ddd4013183"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Vendor Renewal Request ">3df64a3ac341cb904b15f3ddd40131d6</model>
+        <model_id>3df64a3ac341cb904b15f3ddd40131d6</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_3df64a3ac341cb904b15f3ddd40131d6</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:02:18</sys_created_on>
+        <sys_id>6463de76c3c1cb904b15f3ddd40131da</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:20:46</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=6463de76c3c1cb904b15f3ddd40131da"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Vendor Renewal Request ">3df64a3ac341cb904b15f3ddd40131d6</model>
+        <model_id>3df64a3ac341cb904b15f3ddd40131d6</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_3df64a3ac341cb904b15f3ddd40131d6</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:02:19</sys_created_on>
+        <sys_id>706312b6c3c1cb904b15f3ddd4013179</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:20:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=706312b6c3c1cb904b15f3ddd4013179"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Vendor Renewal Request ">3df64a3ac341cb904b15f3ddd40131d6</model>
+        <model_id>3df64a3ac341cb904b15f3ddd40131d6</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_3df64a3ac341cb904b15f3ddd40131d6</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:02:19</sys_created_on>
+        <sys_id>f86312b6c3c1cb904b15f3ddd4013183</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:02:19</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f86312b6c3c1cb904b15f3ddd4013183"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=3df64a3ac341cb904b15f3ddd40131d6"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3df64a3ac341cb904b15f3ddd40131d6"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=3df64a3ac341cb904b15f3ddd40131d6^sys_idNOT INd0639e76c3c1cb904b15f3ddd40131fc"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">3df64a3ac341cb904b15f3ddd40131d6</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:02:17</sys_created_on>
+        <sys_id>d0639e76c3c1cb904b15f3ddd40131fc</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:21:16</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=3df64a3ac341cb904b15f3ddd40131d6^sys_idNOT IN1ee4927ac3c1cb904b15f3ddd4013172,74f39276c3c1cb904b15f3ddd40131ce,8910a272c345cb904b15f3ddd4013143,e7469efac3c1cb904b15f3ddd4013136,ffc0eab2c345cb904b15f3ddd4013133"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">3df64a3ac341cb904b15f3ddd40131d6</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>d3c1b179-2911-4da5-ae76-bf759531c055</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:08:58</sys_created_on>
+        <sys_id>1ee4927ac3c1cb904b15f3ddd4013172</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-06-01 05:07:19</sys_updated_on>
+        <ui_id>dc9398ae-e30d-46bb-9fbc-fbcd75ebf4f2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBD9K8jnKEoIRYXbqghppX5I7S6Xbjdy7AlYcj5qOxQW8d934jghgqpLpV7QcsJvZjzvTeYlzzsiOJmSEfAgnIRjFoVRNAyC4fUoTMZREg55RAFC4pGcZoCZClihOJ7XVFY1sNv9LDk1wOPQZ5VSkJv9HuNc6FLS7cKlIcJWQnKMk+nzi0dKqvBGA4pMd0ehcylJmoDE1MeW0zFHsy3rMy9YlSGvWLTgraucucjg+wwjWFTTCQOPwMZAzgGJpFRq8EhGc1RZqC2ZGlUhoIDyh1xuu4yVyE0jNKMbLf5g51FQ56WAypgbQneM3YAaOJ1RQ5/wZmYq1c2rEAx0MxMOKa2kueljTcJDaUSRNyWGJrKtLmSV5ffNREh3Qe95VBpJQFnrrJk3stKnVfH22JKci9yOxEmUBaOyO1FjlEgqU9PZEZBgZ5zRshT5Mi5VsRa2GKlk/lLiwU9l8YY9tVjmPmU1bx+nSv054jMLL6gStYg7vAaL9x7RW30jqdYHKTjD+LWqmTTCnITYTsGOILabUBczJUrzDVutwRHfe27pk6uPNoxNDgvVu/Ow+Js4nASj8Wgcr7F/oeLA/Tld/g7/nAXOINha4Id98O8Tdi44wW77tYP7JuA8cPVlHri+JA84GRdvgn+tfjD88OXa2yS77bq39trgy/5XFQQRh00pFPDf1PZoMNvn1AFnVn3OH2eoaP0xFyC5fkdWaw7IkK6BuJF5ZBAXHCxcsPtQfJlLwnFgfxfklf/me/HyFyx26BomCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1ee4927ac3c1cb904b15f3ddd4013172"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">3df64a3ac341cb904b15f3ddd40131d6</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:04:46</sys_created_on>
+        <sys_id>74f39276c3c1cb904b15f3ddd40131ce</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-06-01 05:07:19</sys_updated_on>
+        <ui_id>6b652ddf-238c-41ec-a571-756ec477f1ec</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YTW/bOBCG/0rAs+OlLEuRfQtqBOhitwXy0UscCDQ5cljQkkpKabyG/3tHImWpduI6u84hm16CcDhDvTN6hhR9uyJSkDE5i5IBjEYDOvMo9SmNAk4jH2b+WXjmM05Jj6RsAeipgWda4PiBqbIyrFY3uWAFiNjr81JrSIv1GueFNLliyy/ODS38XiqB82R8e9cjOdO4YgGajFdbU4dKUmwGCl0vG03bGotlXo1FxssF6oplY/zLRU7czMnHCc5gUCWH9gg8FpAKQB0JUwZ6ZMFSTDLTSzIudIkGDUx8TtVy43Ev08LmuWCPRv6DD/YHlV8CmBh3NdgMY1cfa04mrGBXuDIvSr0pVyY5GFsSAQkrVfGha7MOn/NCZqkNKdhMNdGZKhfpJ1sQslmg8zpKgyIgr/KslNu0kqv77PtlI/JCpnVFXIoq40xtRqwotJyVRSVnRUBBXeIFy3OZzuNcZw+yDkYpi/5c4aCfqOw7PtPIedpnvNLdx6qy/gXaJ7X5C9OySuJvXAaD1z1iluaDYsa0qWAN429lpcQm5lKI6yrYElRxXMu8OMenPIDTvO453Gd8L1u8Rcku19L+GHsjOgyHYfyAT810TN0/u8Rv7C/j/gBtDffXTtyWVkd9PYzruZ+hr8NOPtkJx7y3n3lnaaG3tDzBfETfEPMurTcP/a94h2HoB/jnLPGpN/BoBGEU8RFlPArDYOi3DKECzIGpGF+1wbVb8o+wpR8go0H73Ok4uWx0PCvQ4W7wxaTzLdSvGqPDfPBCzJ/f273wPYFeyuutKlvLTp1fpyOqx92k8lsJHyuOwsEsHNFInIqEzk6HkR+cMg70FEIvgECEPPD8V+gi6u3bmUX0BKSJBCWO20QHqNhpogsn4zl5roXq4VMnRh2/dWIcr5UiSt9SL72nDyW+FzboHBxfs1Knr0P8ASIa4v+0KraB3xb3b3j3f/P+/+d9GOxFrfOxvdlDeZYKWSk2HertzgvmEr4CL8x5ury5feKi3HeXCOSIzUGv13e77fJflnpZnx2Q/ObGXSowvyqG67L2i80FdTut/c5zk67bhse6g7+xZnsvNxK+l7Vk1LIlSiwQst79yWlKrOwpGU9JmqUwJb0pqbziCq7ajB4objNR21ar9dpaSs3cAl5n2EYLtjS1p+H3IJDN2vqTJa6bwdmP8YvXATVp+m9SwsnEFmW3TM2FqNFp6yJ3Trkr51Cv9Me17J52wdFOu+Hv9jvG9SduttHqKMPd74g9efcDAah5sAYWAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=74f39276c3c1cb904b15f3ddd40131ce"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">3df64a3ac341cb904b15f3ddd40131d6</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>c411caf6-33fd-43d3-9af0-801f4e51b61e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:57:46</sys_created_on>
+        <sys_id>8910a272c345cb904b15f3ddd4013143</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-06-01 05:07:19</sys_updated_on>
+        <ui_id>f4ea866f-c310-4b91-b4f3-e67f256a036b</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8910a272c345cb904b15f3ddd4013143"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">3df64a3ac341cb904b15f3ddd40131d6</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>c411caf6-33fd-43d3-9af0-801f4e51b61e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:15:04</sys_created_on>
+        <sys_id>e7469efac3c1cb904b15f3ddd4013136</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-06-01 05:07:19</sys_updated_on>
+        <ui_id>e59106bd-742d-4d9c-8895-7fc9520754f1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VWW3PaOBT+Kxo/5UIdGwjT0KdM03R3ppvMNN28lNYjrGNQR5a9kkygDP+9RxcbQrJpOtuXzPIA6Fy/8+k7hs/riLNoHA2BJelZOsoH6WDQT5L+62E6HQ2maZ8NKEAa9SJJS8BIBXmlGJ4XVDTWsF7/XTNqgGVpnDdKgTSbDfoZ17Wgq9sQhpZ8zgVDfzT+/KUX1VRhRQMqGq/3XM+FJOgUBIZ+bDHtYzSr2p5ZlTcl4sp4a/wQMi+Ch/x5gR5MsnDSpBfB0oBkgEAKKjT0opJKnLJSq2hsVIMGBZRdS7HqIuZcGj9oSZeaf8fOw8TGFYCT5YGE7pgFgry5uKCG3mDl3DSq46viOWjPCYOCNsK83bX5gOva8Er6FEOnos2uRFPKK89I1BXYuY9GIwio7ZwWuR+ruJlXdx9bkJdcOkrCiKLKqehO1BjFp42xcNYRCHAcl7SuuZxltaoW3CUjlDKeCTzEhajusKfmMxnT3OKOkVUaX6L9wplvqeJ2iL+wDCZvepFe6beCar0dBTnM/mksEj9YGCFzLDgKMqcEm5wrXptzbLWAAHzTC6Kfnj6lsPxsK6idmlvhL7P0LBmOhqNsgf0rlSXhy0Pxd/ZfW4FnAGxX4JO7+McBhy14YPuwm0uuvCPswOlv24HXL2kHwhgvfgl+Jv2k/+TDdUdJTu16R/awrLlaZfaRP2mSZMAK9sq3AvZVm85MXeOv/sObrGgeLsd/L/hrW/WM2dutuuQgmH6EjHaloMRJDGSenL21Ck5yG5zdz8tv2610lLjXC9qw/8GvjB/R2xzmrcDt8ang6ORoIo+OznNkXxOL9+TcDUDsAKTRODMxcyAFy5ylmn6D3MTkxhUgZaMNUYC3KwklTpUxsRWvrfaIbMopfnBNqqLQYMh0RY5TwiV5p1SlyB8oQmFb3ICnzYFZUC7cT0TlNKBJ0BRpagRWK4RqcyZRPIkILXDzWng2HZYU9wDGiEYRPa+UwSvIiV/gNjDGO57NQLX/IGMXaO/QzYVd39haYbKuijWeTORE2toh9Z1ju60v4Y68t6JA5cPBISbcC4uRBKfVg38DsnN5NnumYy6L6uBeFesgHgQa4Q6Y7faJl/AoDOtwUPaCLZgr/DuqeO4xYVV83Qc824s5JMfkYDA6JUekP8S3UdK+4XMmOZzIHXDY7WfsdCFbZvZRIgIfbr8FELvUTCJbdhIdb/sFDOH6OvMb3CtNF8C6x8Vms/nyAx7oZnGUDAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e7469efac3c1cb904b15f3ddd4013136"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">3df64a3ac341cb904b15f3ddd40131d6</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>d3c1b179-2911-4da5-ae76-bf759531c055</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:00:57</sys_created_on>
+        <sys_id>ffc0eab2c345cb904b15f3ddd4013133</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-06-01 05:07:20</sys_updated_on>
+        <ui_id>32e34af0-4c63-4c50-9c1e-88a9e1c34698</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ffc0eab2c345cb904b15f3ddd4013133"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=3df64a3ac341cb904b15f3ddd40131d6"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=3df64a3ac341cb904b15f3ddd40131d6^sys_idNOT IN49349af6c3c1cb904b15f3ddd40131ca,95b4daf6c3c1cb904b15f3ddd4013188"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8397d6bec3c1cb904b15f3ddd4013131</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">3df64a3ac341cb904b15f3ddd40131d6</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:05:53</sys_created_on>
+        <sys_id>49349af6c3c1cb904b15f3ddd40131ca</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:08</sys_updated_on>
+        <ui_id>c411caf6-33fd-43d3-9af0-801f4e51b61e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UTW/bMAz9K4PPieGP2GlzCzYUGLCtwFr0shUGLdGJMFnyJDlpFuS/j/JHGrQJNgw97mY9iuR71KP3gW5d0zp7r5fWipUKFt8eJ4FQHqPvfaCgxmARMK24cEKrogMmwQZk6wPLpjF6g5wgLmwjYffwOsLWQnKDQ/UGDNVwaILF/kXI7RosJJQoqcCdM0KtKF1wOlURVPE1i1ma5GkSRcnVLC7ztIwTngJCSvfGxPcj2XefOmRyUYXvR7gdO2nDPa04mgT45FBxor+oQFqcBDUoDk6b3RExCPxWyWdgLZSjcoG//GTFL6qdZJm/WCFpZNgHj8diGFkPs7UWDG8bT7BHHJRyyGFatrX60uvww8YKWunGYRPSWqqHjSftWQyUqru13n4dG94I1QkcglIzkMcTOBpD2Tq0/mFQYk2FihqahoZT+McUXTJxqcOVpENYSb2lpt45ITBPPKQZQXhD+IcOfgAjvIrPVIaSe5olWMGKzmVUzhmScOjGUvxsPaFe4CCl6KdBFywzonFL6rPBgfVh8tqiJ+7c7/MyzxLOq2mSXrHpLEY2hWweT+dZjmw2n1eEhNBZFWRhHTg8HL63UZRyuGjttyr7FntxDVmVxVF2fi9m+bm9OLMRl5ch+cMy+Of7y12Iouj/Mpwug7BFb+pBW9f8n3fh0Ru/72B733BkwhKRe499HP/qPrAjAwh2Cm21+eElPGOH30ffgDcfBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c797d6bec3c1cb904b15f3ddd4013136</block>
+        <comment/>
+        <connected_to>c411caf6-33fd-43d3-9af0-801f4e51b61e</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">3df64a3ac341cb904b15f3ddd40131d6</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:08:05</sys_created_on>
+        <sys_id>95b4daf6c3c1cb904b15f3ddd4013188</sys_id>
+        <sys_mod_count>22</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:08</sys_updated_on>
+        <ui_id>d3c1b179-2911-4da5-ae76-bf759531c055</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=3df64a3ac341cb904b15f3ddd40131d6^sys_idNOT IN0363ea7ac345cb904b15f3ddd4013197,2243aa3ac345cb904b15f3ddd40131b6,3f746ebac345cb904b15f3ddd4013110,6243aa3ac345cb904b15f3ddd40131b5,73746ebac345cb904b15f3ddd4013111,77746ebac345cb904b15f3ddd4013110,bf746ebac345cb904b15f3ddd401310f,f7746ebac345cb904b15f3ddd401310f"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>3df64a3ac341cb904b15f3ddd40131d6</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current.vendor_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:12:22</sys_created_on>
+        <sys_id>0363ea7ac345cb904b15f3ddd4013197</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:12:22</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>3133d88f-279a-4bf6-8cb7-bfb71f7177c5</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>3df64a3ac341cb904b15f3ddd40131d6</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current.vendor_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:11:47</sys_created_on>
+        <sys_id>2243aa3ac345cb904b15f3ddd40131b6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:11:47</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c35c8f60-65f2-44b9-820a-1b3771f331cd</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>3df64a3ac341cb904b15f3ddd40131d6</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:17:04</sys_created_on>
+        <sys_id>3f746ebac345cb904b15f3ddd4013110</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:04</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>88f6a1de-80b2-4609-bf76-782676341d9f</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>3df64a3ac341cb904b15f3ddd40131d6</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current.expiry_date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:11:47</sys_created_on>
+        <sys_id>6243aa3ac345cb904b15f3ddd40131b5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:11:47</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>d68c0fba-06cf-44ca-b27c-2325d03521b5</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>3df64a3ac341cb904b15f3ddd40131d6</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current.vendor_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:17:04</sys_created_on>
+        <sys_id>73746ebac345cb904b15f3ddd4013111</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:04</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>fa4c2569-277e-4fe5-bdc0-a82d71c110f5</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>3df64a3ac341cb904b15f3ddd40131d6</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:17:04</sys_created_on>
+        <sys_id>77746ebac345cb904b15f3ddd4013110</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:04</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>977bb7fe-41b1-4bfc-9383-b31c09bb20ed</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>3df64a3ac341cb904b15f3ddd40131d6</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current.expiry_date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:17:04</sys_created_on>
+        <sys_id>bf746ebac345cb904b15f3ddd401310f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:04</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>6bd41de6-d749-403a-b6a2-b2e1f81f9186</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>3df64a3ac341cb904b15f3ddd40131d6</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current.expiry_date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:17:04</sys_created_on>
+        <sys_id>f7746ebac345cb904b15f3ddd401310f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:04</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>69c15749-fb9c-47dd-96d9-06371c6576ae</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=3df64a3ac341cb904b15f3ddd40131d6"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_3df64a3ac341cb904b15f3ddd40131d6</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:02:19</sys_created_on>
+        <sys_id>346312b6c3c1cb904b15f3ddd401318b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:02:19</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_3df64a3ac341cb904b15f3ddd40131d6</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:02:19</sys_created_on>
+        <sys_id>746312b6c3c1cb904b15f3ddd4013175</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:02:19</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_3df64a3ac341cb904b15f3ddd40131d6</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:02:19</sys_created_on>
+        <sys_id>fc6312b6c3c1cb904b15f3ddd401317f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:02:19</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_3df64a3ac341cb904b15f3ddd40131d6"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_3df64a3ac341cb904b15f3ddd40131d6"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>vendor_renewal_request</internal_name>
+        <label_cache>[{"name":"Updated_1.current.expiry_date","label":"Trigger - Record Updated➛vendor Record➛Expiry Date","reference":"","reference_display":"Expiry Date","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1904646_vendor_0_vendor","column_name":"expiry_date","usedInstances":{"f4ea866f-c310-4b91-b4f3-e67f256a036b":[null]}},{"name":"Updated_1.current.vendor_name","label":"Trigger - Record Updated➛vendor Record➛Vendor Name","reference":"","reference_display":"Vendor Name","type":"string","base_type":"string","parent_table_name":"x_1904646_vendor_0_vendor","column_name":"vendor_name","usedInstances":{"f4ea866f-c310-4b91-b4f3-e67f256a036b":[null],"32e34af0-4c63-4c50-9c1e-88a9e1c34698":[null]}},{"name":"Updated_1.current.contact_email","label":"Trigger - Record Updated➛vendor Record➛Contact Email","reference":"","reference_display":"Contact Email","type":"string","base_type":"string","parent_table_name":"x_1904646_vendor_0_vendor","column_name":"contact_email","usedInstances":{"f4ea866f-c310-4b91-b4f3-e67f256a036b":["ah_to"],"32e34af0-4c63-4c50-9c1e-88a9e1c34698":["ah_to"]}},{"name":"6b652ddf-238c-41ec-a571-756ec477f1ec.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"c411caf6-33fd-43d3-9af0-801f4e51b61e":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Updated_1.current.vendor_manager","label":"Trigger - Record Updated➛vendor Record➛Vendor Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1904646_vendor_0_vendor","column_name":"vendor_manager","usedInstances":{"6b652ddf-238c-41ec-a571-756ec477f1ec":["approval_conditions"]}},{"name":"Updated_1.current","label":"Trigger - Record Updated➛vendor Record","reference":"x_1904646_vendor_0_vendor","reference_display":"vendor","type":"reference","base_type":"reference","usedInstances":{"6b652ddf-238c-41ec-a571-756ec477f1ec":["record"],"49a88365-b88c-44ee-8f6b-60ee86d2a86f":["record"],"dc9398ae-e30d-46bb-9fbc-fbcd75ebf4f2":["record"],"e59106bd-742d-4d9c-8895-7fc9520754f1":["record"],"f4ea866f-c310-4b91-b4f3-e67f256a036b":[null]},"attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>Vendor Renewal Request </name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Vendor Renewal Request ">3df64a3ac341cb904b15f3ddd40131d6</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:21:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fab7dabec3c1cb904b15f3ddd4013134</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:11</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=fab7dabec3c1cb904b15f3ddd4013134"/>
+    <sys_variable_value action="delete_multiple" query="document_key=fab7dabec3c1cb904b15f3ddd4013134"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=fab7dabec3c1cb904b15f3ddd4013134"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=fab7dabec3c1cb904b15f3ddd4013134^sys_idNOT INbab7dabec3c1cb904b15f3ddd4013136"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>fab7dabec3c1cb904b15f3ddd4013134</id>
+        <name>Vendor Renewal Request </name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:21:17</sys_created_on>
+        <sys_id>bab7dabec3c1cb904b15f3ddd4013136</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:21:17</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=bab7dabec3c1cb904b15f3ddd4013136"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=fab7dabec3c1cb904b15f3ddd4013134^sys_idNOT IN3ab7dabec3c1cb904b15f3ddd4013188,b2b7dabec3c1cb904b15f3ddd4013139,b6b7dabec3c1cb904b15f3ddd401317d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Vendor Renewal Request ">fab7dabec3c1cb904b15f3ddd4013134</model>
+        <model_id>fab7dabec3c1cb904b15f3ddd4013134</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_fab7dabec3c1cb904b15f3ddd4013134</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:21:18</sys_created_on>
+        <sys_id>3ab7dabec3c1cb904b15f3ddd4013188</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3ab7dabec3c1cb904b15f3ddd4013188"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Vendor Renewal Request ">fab7dabec3c1cb904b15f3ddd4013134</model>
+        <model_id>fab7dabec3c1cb904b15f3ddd4013134</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_fab7dabec3c1cb904b15f3ddd4013134</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:21:17</sys_created_on>
+        <sys_id>b2b7dabec3c1cb904b15f3ddd4013139</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b2b7dabec3c1cb904b15f3ddd4013139"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Vendor Renewal Request ">fab7dabec3c1cb904b15f3ddd4013134</model>
+        <model_id>fab7dabec3c1cb904b15f3ddd4013134</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_fab7dabec3c1cb904b15f3ddd4013134</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:21:18</sys_created_on>
+        <sys_id>b6b7dabec3c1cb904b15f3ddd401317d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:43:22</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b6b7dabec3c1cb904b15f3ddd401317d"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=fab7dabec3c1cb904b15f3ddd4013134"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=fab7dabec3c1cb904b15f3ddd4013134"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=fab7dabec3c1cb904b15f3ddd4013134^sys_idNOT IN8bb7dabec3c1cb904b15f3ddd40131a5"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">fab7dabec3c1cb904b15f3ddd4013134</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:21:18</sys_created_on>
+        <sys_id>8bb7dabec3c1cb904b15f3ddd40131a5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:21:18</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9Va227jNhD9FUFPLZAWkuVLnD6lTtINkE0A27t9SAOBIimbqEw5IqXEu8i/d6ibZV0cX5St9yWJSWrmzPDMGTLy43fdQw719At9ihyP6mc645IGHHnT1ZLCsFTDNkcLNbdAnCDpByv9QgYhPdPdwF9M6WLpIQmLXeQJGPQDQgP9wjzTI+SFdLIStwQswfOxmdSmnk7D51fbHBrdfrdvR5QTP7CN9A9YQ5gA66uv6dJ8HM+ZRwLK9YvHpzN9iQIwLZXb76UppnybhCCzQw1smVanYxid867p9C3H7BALUXQOBst5KGGVNelYB0pfJQCjJM9BJVMBReSBe6vCilfBvoHNc0PNuhQQY5rkKf9op+Enw3juM0wflpL5PBlJ0CWTvhcu+H2CWiWOuij0ZJY4GAkF2KNLBZTLHIc7mfsv48zhDeNxTOmk52Pk5Z+QlAFzQkmFSrPLPEi4nWRE+GEQox9fjx7GV/bfl9PRp+uxPb6eTMe3o+n1lf4Wx2U/h8pigjDFYifhvOW7fcOop7aNhwuHqt0WOGBLeYklizKevZ2tuTvyOWFxVir8xdmU2ORvFv02AhtGI4VxwWNGYyHByD+hYViKffQFeXZAn0MqJBBjX8Y6zhARihoY2x8UGFuMvgaerElEMcJt3E1HmsnbNYz/ib6pAB3K3oVPqHe1NqfD5GwGfGZ8GUqVoywvtr+kgcoHPKd/vbwbfbq8/+t68kf6+2b88Dn7e/oAz70gLoUtfRsRYheyrlxALO+VQZKTai28XwVByMGEne9ntRbiDch34o4JCPwRKjnLcmwS5t271OQ45JoPGw8/NBwGkGSpZYro3i7QLN0bd0I9imWBRO4XUfz0mQnB+KyAOncaZ6XiM3cHZNSykBLf4kjnT20KQTXpUSmZpQ62txL0MTG7zqBvDJQOmIbluKYxMHrIJZZhDK2CElTBNKKUJUq0qAj76YGIKejtQLhyYlPIRrEGdiJPtMm8LHRFjFR2Ru1AM1uC1lHQSvJp7aWfORmT4atNTm4LreVTAyIRgifIrnKoFuyge67nv4B0H6B5DsL/zgI/5KQsQsqmxri2XqH9kubv1xb1z/UDuh3A5opTUr512jPiIr5qQfO6FJMBXAgMkDoLVM7pDYcORh3XHfQH1CAlzVvDqMV2wlr3DseiOpI26V4tXaI6lu2heEcArKjf3gCP172UjrWql8z9HPr2MqfcBqiB7SkFq8jczGOEZnPt1njFdbSu6mPr3HLPSa83GOAB3HCgzt0udZDZ7fTQcNC3aL9U5xUo22DKmsx84L1HrETsvkEDviRTp3WF/0iyCiqlaj37d2QOJ9X4GZQ4KXRFtRlaLCV+oN37/Lfb9TptQqHZxVfetlrzLijUxmofC8Px5bxyNgDXf8L4hmt1pmzIysldmkokiTZjPfoAcW4Ne8S16oVl0KkTljWYZpgnepTYsS6ixgqrO1PsSvOotloaDwEHELdEjuLpYMvxpa2kmK0npfNxSbGOPjJlFdh4UzwE7E/UuOIzxDHdS/mktu8WJfvK12BCAycac7X0f41w8XdWmpxTSKkHZ2NwqCnvx2p1sXdUoeQM/rFAktN2pYfBsJYem06vPZWo0O4dF7tDhwythrNvr/ns29ynStMn2qz2roWorrS2dqz97JZt1vasAlE3ebBjN2o16vqWdFzUtU3pvaiPbzfbbug1KE6/kSjQ02QbDmgfPseluwZu82VLyNlzSG08R3yWvEjJHN1AninCcy1ZoiVL2mwA3gtaCb3ciYC0qi7SfzvDAFQIT/SrLc80osGqEqsa1MIlUc3hhzefLV+OSN9DChnAk7PVRsXiNl4oYXPY61jkHFvm0Kp+GcIsNJ5NLjcjbOw073w3oqnTzFn8TrbgPt0vyRY01rX8xaq2QBLPqTjTYFPjlxix7LFAyHj173qLtyxMq9tR14gaiylqqsNGYd9SH1G5suqUvIbrUakuilq+9T61JXyzlfA7bYRvHRZ+9+hWltVnbS9Ls9du/zq0XT39B95ZLbn5JQAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=fab7dabec3c1cb904b15f3ddd4013134^sys_idNOT IN06512636c345cb904b15f3ddd401317e,0fb7dabec3c1cb904b15f3ddd40131a1,4e512636c345cb904b15f3ddd401317c,4fb7dabec3c1cb904b15f3ddd40131a2,8fb7dabec3c1cb904b15f3ddd401319e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">fab7dabec3c1cb904b15f3ddd4013134</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>d3c1b179-2911-4da5-ae76-bf759531c055</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:03:17</sys_created_on>
+        <sys_id>06512636c345cb904b15f3ddd401317e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:12:29</sys_updated_on>
+        <ui_id>32e34af0-4c63-4c50-9c1e-88a9e1c34698</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=06512636c345cb904b15f3ddd401317e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">fab7dabec3c1cb904b15f3ddd4013134</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>c411caf6-33fd-43d3-9af0-801f4e51b61e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:21:18</sys_created_on>
+        <sys_id>0fb7dabec3c1cb904b15f3ddd40131a1</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:57:17</sys_updated_on>
+        <ui_id>e59106bd-742d-4d9c-8895-7fc9520754f1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VWW3PaOBT+Kxo/5UIdGwjT0KdM03R3ppvMNN28lNYjrGNQR5a9kkygDP+9RxcbQrJpOtuXzPIA6Fy/8+k7hs/riLNoHA2BJelZOsoH6WDQT5L+62E6HQ2maZ8NKEAa9SJJS8BIBXmlGJ4XVDTWsF7/XTNqgGVpnDdKgTSbDfoZ17Wgq9sQhpZ8zgVDfzT+/KUX1VRhRQMqGq/3XM+FJOgUBIZ+bDHtYzSr2p5ZlTcl4sp4a/wQMi+Ch/x5gR5MsnDSpBfB0oBkgEAKKjT0opJKnLJSq2hsVIMGBZRdS7HqIuZcGj9oSZeaf8fOw8TGFYCT5YGE7pgFgry5uKCG3mDl3DSq46viOWjPCYOCNsK83bX5gOva8Er6FEOnos2uRFPKK89I1BXYuY9GIwio7ZwWuR+ruJlXdx9bkJdcOkrCiKLKqehO1BjFp42xcNYRCHAcl7SuuZxltaoW3CUjlDKeCTzEhajusKfmMxnT3OKOkVUaX6L9wplvqeJ2iL+wDCZvepFe6beCar0dBTnM/mksEj9YGCFzLDgKMqcEm5wrXptzbLWAAHzTC6Kfnj6lsPxsK6idmlvhL7P0LBmOhqNsgf0rlSXhy0Pxd/ZfW4FnAGxX4JO7+McBhy14YPuwm0uuvCPswOlv24HXL2kHwhgvfgl+Jv2k/+TDdUdJTu16R/awrLlaZfaRP2mSZMAK9sq3AvZVm85MXeOv/sObrGgeLsd/L/hrW/WM2dutuuQgmH6EjHaloMRJDGSenL21Ck5yG5zdz8tv2610lLjXC9qw/8GvjB/R2xzmrcDt8ang6ORoIo+OznNkXxOL9+TcDUDsAKTRODMxcyAFy5ylmn6D3MTkxhUgZaMNUYC3KwklTpUxsRWvrfaIbMopfnBNqqLQYMh0RY5TwiV5p1SlyB8oQmFb3ICnzYFZUC7cT0TlNKBJ0BRpagRWK4RqcyZRPIkILXDzWng2HZYU9wDGiEYRPa+UwSvIiV/gNjDGO57NQLX/IGMXaO/QzYVd39haYbKuijWeTORE2toh9Z1ju60v4Y68t6JA5cPBISbcC4uRBKfVg38DsnN5NnumYy6L6uBeFesgHgQa4Q6Y7faJl/AoDOtwUPaCLZgr/DuqeO4xYVV83Qc824s5JMfkYDA6JUekP8S3UdK+4XMmOZzIHXDY7WfsdCFbZvZRIgIfbr8FELvUTCJbdhIdb/sFDOH6OvMb3CtNF8C6x8Vms/nyAx7oZnGUDAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0fb7dabec3c1cb904b15f3ddd40131a1"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">fab7dabec3c1cb904b15f3ddd4013134</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>c411caf6-33fd-43d3-9af0-801f4e51b61e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:03:17</sys_created_on>
+        <sys_id>4e512636c345cb904b15f3ddd401317c</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:11</sys_updated_on>
+        <ui_id>f4ea866f-c310-4b91-b4f3-e67f256a036b</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4e512636c345cb904b15f3ddd401317c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">fab7dabec3c1cb904b15f3ddd4013134</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>d3c1b179-2911-4da5-ae76-bf759531c055</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:21:18</sys_created_on>
+        <sys_id>4fb7dabec3c1cb904b15f3ddd40131a2</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:03:24</sys_updated_on>
+        <ui_id>dc9398ae-e30d-46bb-9fbc-fbcd75ebf4f2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBD9K8jnKEoIRYXbqghppX5I7S6Xbjdy7AlYcj5qOxQW8d934jghgqpLpV7QcsJvZjzvTeYlzzsiOJmSEfAgnIRjFoVRNAyC4fUoTMZREg55RAFC4pGcZoCZClihOJ7XVFY1sNv9LDk1wOPQZ5VSkJv9HuNc6FLS7cKlIcJWQnKMk+nzi0dKqvBGA4pMd0ehcylJmoDE1MeW0zFHsy3rMy9YlSGvWLTgraucucjg+wwjWFTTCQOPwMZAzgGJpFRq8EhGc1RZqC2ZGlUhoIDyh1xuu4yVyE0jNKMbLf5g51FQ56WAypgbQneM3YAaOJ1RQ5/wZmYq1c2rEAx0MxMOKa2kueljTcJDaUSRNyWGJrKtLmSV5ffNREh3Qe95VBpJQFnrrJk3stKnVfH22JKci9yOxEmUBaOyO1FjlEgqU9PZEZBgZ5zRshT5Mi5VsRa2GKlk/lLiwU9l8YY9tVjmPmU1bx+nSv054jMLL6gStYg7vAaL9x7RW30jqdYHKTjD+LWqmTTCnITYTsGOILabUBczJUrzDVutwRHfe27pk6uPNoxNDgvVu/Ow+Js4nASj8Wgcr7F/oeLA/Tld/g7/nAXOINha4Id98O8Tdi44wW77tYP7JuA8cPVlHri+JA84GRdvgn+tfjD88OXa2yS77bq39trgy/5XFQQRh00pFPDf1PZoMNvn1AFnVn3OH2eoaP0xFyC5fkdWaw7IkK6BuJF5ZBAXHCxcsPtQfJlLwnFgfxfklf/me/HyFyx26BomCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4fb7dabec3c1cb904b15f3ddd40131a2"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">fab7dabec3c1cb904b15f3ddd4013134</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:21:18</sys_created_on>
+        <sys_id>8fb7dabec3c1cb904b15f3ddd401319e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:21:18</sys_updated_on>
+        <ui_id>6b652ddf-238c-41ec-a571-756ec477f1ec</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YTW/bOBCG/0rAs+OlLEuRfQtqBOhitwXy0UscCDQ5cljQkkpKabyG/3tHImWpduI6u84hm16CcDhDvTN6hhR9uyJSkDE5i5IBjEYDOvMo9SmNAk4jH2b+WXjmM05Jj6RsAeipgWda4PiBqbIyrFY3uWAFiNjr81JrSIv1GueFNLliyy/ODS38XiqB82R8e9cjOdO4YgGajFdbU4dKUmwGCl0vG03bGotlXo1FxssF6oplY/zLRU7czMnHCc5gUCWH9gg8FpAKQB0JUwZ6ZMFSTDLTSzIudIkGDUx8TtVy43Ev08LmuWCPRv6DD/YHlV8CmBh3NdgMY1cfa04mrGBXuDIvSr0pVyY5GFsSAQkrVfGha7MOn/NCZqkNKdhMNdGZKhfpJ1sQslmg8zpKgyIgr/KslNu0kqv77PtlI/JCpnVFXIoq40xtRqwotJyVRSVnRUBBXeIFy3OZzuNcZw+yDkYpi/5c4aCfqOw7PtPIedpnvNLdx6qy/gXaJ7X5C9OySuJvXAaD1z1iluaDYsa0qWAN429lpcQm5lKI6yrYElRxXMu8OMenPIDTvO453Gd8L1u8Rcku19L+GHsjOgyHYfyAT810TN0/u8Rv7C/j/gBtDffXTtyWVkd9PYzruZ+hr8NOPtkJx7y3n3lnaaG3tDzBfETfEPMurTcP/a94h2HoB/jnLPGpN/BoBGEU8RFlPArDYOi3DKECzIGpGF+1wbVb8o+wpR8go0H73Ok4uWx0PCvQ4W7wxaTzLdSvGqPDfPBCzJ/f273wPYFeyuutKlvLTp1fpyOqx92k8lsJHyuOwsEsHNFInIqEzk6HkR+cMg70FEIvgECEPPD8V+gi6u3bmUX0BKSJBCWO20QHqNhpogsn4zl5roXq4VMnRh2/dWIcr5UiSt9SL72nDyW+FzboHBxfs1Knr0P8ASIa4v+0KraB3xb3b3j3f/P+/+d9GOxFrfOxvdlDeZYKWSk2HertzgvmEr4CL8x5ury5feKi3HeXCOSIzUGv13e77fJflnpZnx2Q/ObGXSowvyqG67L2i80FdTut/c5zk67bhse6g7+xZnsvNxK+l7Vk1LIlSiwQst79yWlKrOwpGU9JmqUwJb0pqbziCq7ajB4objNR21ar9dpaSs3cAl5n2EYLtjS1p+H3IJDN2vqTJa6bwdmP8YvXATVp+m9SwsnEFmW3TM2FqNFp6yJ3Trkr51Cv9Me17J52wdFOu+Hv9jvG9SduttHqKMPd74g9efcDAah5sAYWAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8fb7dabec3c1cb904b15f3ddd401319e"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=fab7dabec3c1cb904b15f3ddd4013134"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=fab7dabec3c1cb904b15f3ddd4013134^sys_idNOT IN43b7dabec3c1cb904b15f3ddd401319d,4fb7dabec3c1cb904b15f3ddd401319a"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c797d6bec3c1cb904b15f3ddd4013136</block>
+        <comment/>
+        <connected_to>c411caf6-33fd-43d3-9af0-801f4e51b61e</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">fab7dabec3c1cb904b15f3ddd4013134</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:21:18</sys_created_on>
+        <sys_id>43b7dabec3c1cb904b15f3ddd401319d</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:11</sys_updated_on>
+        <ui_id>d3c1b179-2911-4da5-ae76-bf759531c055</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8397d6bec3c1cb904b15f3ddd4013131</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Vendor Renewal Request ">fab7dabec3c1cb904b15f3ddd4013134</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:21:18</sys_created_on>
+        <sys_id>4fb7dabec3c1cb904b15f3ddd401319a</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:11</sys_updated_on>
+        <ui_id>c411caf6-33fd-43d3-9af0-801f4e51b61e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnWdDDkhPfDAcBCqQN0AS5tIGwIqmYKEWqJGXHNfzvXephG42DNmiOvZmz3OXMaAfeEd26pnX2Xi+sFU+KzL8+BkQoj+HvHVFQczInVCsmnNCq6ICArEG2vrBoGqPXnCHEhG0kbB9eVuhKSGb4ML0BgzMcN2S++60kGDZWEVTxJY1pmuRpEkXJxTQu87SME5YChxQHSii5xKvLkdaHmw4JXuXrto3HrTNCPQ3nm2HK3QhqwzyrOAoIf3ZcMWQ/r0BaHpAaFAOnzfaAGA7sVskjsBLK4TjiLz9b8RMfTLLMX6w4SqS8Lx6OxeBYD1dX4ACptNS1ZrhKV1pQbntzGK+glW55ivUXbhsvtW9xUMqxW8u2Vp97R8hhwPiBEGktkuCNV+qpDzqqu5XefBlZXgvVuTIUpaYgDydw6F3ZOs9nR7jkNQ4qamgadLTwCyC6ZuRSh08SD2El9QYf9dsWAvXEQzQWwmvErzr4AYzwKj7hGGzuaZZgBS26zcRxaBMn+4DYrV1KsPYoEt0tfrSeYi95EFf0/vgWakTjFvjymg869sHLRT/Z8d0uL/MsYayaJOkFnUxjTieQzeLJLMs5nc5mFSIhdAsPsrAOHN/vv7VRlDJ4NSDvNfZt6bqErMriKDufrml+Ll1ncvXGSCV/iJT/nn+ZqCiK/kfqnyMlbNEHYdDWPf6OiXr08enfPHhNhUVq9x77OP7D+MIWl0vQU2ijzXcv6ojtfwFKRmF1qwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=fab7dabec3c1cb904b15f3ddd4013134^sys_idNOT IN2d84e23ec345cb904b15f3ddd40131ea,38736e7ac345cb904b15f3ddd40131f9,6584e23ec345cb904b15f3ddd40131ea,6584e23ec345cb904b15f3ddd40131eb,a984e23ec345cb904b15f3ddd40131eb,bc736e7ac345cb904b15f3ddd40131f8,ed84e23ec345cb904b15f3ddd40131eb,f0736e7ac345cb904b15f3ddd40131f9"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>fab7dabec3c1cb904b15f3ddd4013134</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current.expiry_date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:17:11</sys_created_on>
+        <sys_id>2d84e23ec345cb904b15f3ddd40131ea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:11</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>6bd41de6-d749-403a-b6a2-b2e1f81f9186</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>fab7dabec3c1cb904b15f3ddd4013134</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current.vendor_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:12:29</sys_created_on>
+        <sys_id>38736e7ac345cb904b15f3ddd40131f9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:12:29</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c35c8f60-65f2-44b9-820a-1b3771f331cd</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>fab7dabec3c1cb904b15f3ddd4013134</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current.expiry_date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:17:11</sys_created_on>
+        <sys_id>6584e23ec345cb904b15f3ddd40131ea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:11</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>69c15749-fb9c-47dd-96d9-06371c6576ae</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>fab7dabec3c1cb904b15f3ddd4013134</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:17:11</sys_created_on>
+        <sys_id>6584e23ec345cb904b15f3ddd40131eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:11</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>977bb7fe-41b1-4bfc-9383-b31c09bb20ed</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>fab7dabec3c1cb904b15f3ddd4013134</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:17:11</sys_created_on>
+        <sys_id>a984e23ec345cb904b15f3ddd40131eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:11</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>88f6a1de-80b2-4609-bf76-782676341d9f</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>fab7dabec3c1cb904b15f3ddd4013134</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current.expiry_date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:12:29</sys_created_on>
+        <sys_id>bc736e7ac345cb904b15f3ddd40131f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:12:29</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>d68c0fba-06cf-44ca-b27c-2325d03521b5</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>fab7dabec3c1cb904b15f3ddd4013134</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current.vendor_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:17:11</sys_created_on>
+        <sys_id>ed84e23ec345cb904b15f3ddd40131eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:11</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>fa4c2569-277e-4fe5-bdc0-a82d71c110f5</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>fab7dabec3c1cb904b15f3ddd4013134</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Updated_1.current.vendor_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 07:12:29</sys_created_on>
+        <sys_id>f0736e7ac345cb904b15f3ddd40131f9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:12:29</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>3133d88f-279a-4bf6-8cb7-bfb71f7177c5</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=fab7dabec3c1cb904b15f3ddd4013134"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_fab7dabec3c1cb904b15f3ddd4013134</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:21:18</sys_created_on>
+        <sys_id>0bb7dabec3c1cb904b15f3ddd401318f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:21:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_fab7dabec3c1cb904b15f3ddd4013134</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:21:18</sys_created_on>
+        <sys_id>3eb7dabec3c1cb904b15f3ddd4013184</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:21:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_fab7dabec3c1cb904b15f3ddd4013134</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:21:18</sys_created_on>
+        <sys_id>bab7dabec3c1cb904b15f3ddd4013179</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 06:21:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_fab7dabec3c1cb904b15f3ddd4013134"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_fab7dabec3c1cb904b15f3ddd4013134"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>3df64a3ac341cb904b15f3ddd40131d6</sys_id>
+        <latest_snapshot>fab7dabec3c1cb904b15f3ddd4013134</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch5-12-17-2025_01-05-2026_2218.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=3df64a3ac341cb904b15f3ddd40131d6^sys_idNOT IN93b71ebec3c1cb904b15f3ddd401312d"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"93b71ebec3c1cb904b15f3ddd401312d","name":"plan","plan_signature":null}}</plan>
+        <plan_id>3df64a3ac341cb904b15f3ddd40131d6</plan_id>
+        <snapshot>5a2daa08c39147d04b15f3ddd4013111</snapshot>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 06:21:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>93b71ebec3c1cb904b15f3ddd401312d</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 07:17:12</sys_updated_on>
+        <trigger display_value="">7984263ec345cb904b15f3ddd4013136</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=3df64a3ac341cb904b15f3ddd40131d6"/>
+</record_update>

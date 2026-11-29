@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+    <sysauto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time>1970-01-01 02:00:00</entered_time>
+        <max_drift/>
+        <name>Vendor expiry reminder</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek>1</run_dayofweek>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month>1</run_month>
+        <run_period/>
+        <run_start/>
+        <run_time>1970-01-01 09:00:00</run_time>
+        <run_type>daily</run_type>
+        <run_weekinmonth>1</run_weekinmonth>
+        <script><![CDATA[var gr = new GlideRecord('x_1904646_vendor_0_vendor');
+
+// Only active records with expiry date
+gr.addActiveQuery();
+gr.addNotNullQuery('expiry_date');
+
+gr.query();
+
+while (gr.next()) {
+
+    var today = new GlideDateTime();
+    var expiry = new GlideDateTime(gr.getValue('expiry_date'));
+
+   
+    var diff = expiry.getNumericValue() - today.getNumericValue();
+
+    var daysRemaining = Math.floor(diff / (1000 * 60 * 60 * 24));
+
+    gs.info(`email event triggred ${daysRemaining}`);
+
+    gs.info('outside if');
+   
+    gs.info(daysRemaining);
+
+    if (daysRemaining == 90 || daysRemaining == 60 || daysRemaining == 30 || daysRemaining == 7 || daysRemaining == 3 || daysRemaining == 2 || daysRemaining == 1) {
+
+        gs.info('inside if');
+        gs.info('email event triggred-gr');
+        gs.eventQueue(
+            'x_1904646_vendor_0.vendor.expiry.reminde',
+            gr,
+            daysRemaining,
+            gr.getValue('contact_email')
+        );
+	}
+      else if (daysRemaining <= 0) {
+           
+            gr.setValue('state', 'expired');
+            gr.update();
+            gs.info('Vendor expired: ' + gr.getValue('vendor_name'));
+        }
+
+}
+
+ ]]></script>
+        <sys_class_name>sysauto_script</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-27 06:26:40</sys_created_on>
+        <sys_id>147ec1e6c3c90b904b15f3ddd4013109</sys_id>
+        <sys_mod_count>23</sys_mod_count>
+        <sys_name>Vendor expiry reminder</sys_name>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name>sysauto_script_147ec1e6c3c90b904b15f3ddd4013109</sys_update_name>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-06-09 08:25:30</sys_updated_on>
+        <time_zone>US/Arizona</time_zone>
+        <upgrade_safe>false</upgrade_safe>
+    </sysauto_script>
+</record_update>

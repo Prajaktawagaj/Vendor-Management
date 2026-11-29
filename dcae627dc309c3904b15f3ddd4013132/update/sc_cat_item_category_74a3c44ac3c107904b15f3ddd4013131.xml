@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Vendor Details">cd909bb1c34dc3904b15f3ddd40131c3</sc_cat_item>
+        <sc_category display_value="Office">109cdff8c6112276003b17991a09ad65</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-25 11:38:49</sys_created_on>
+        <sys_id>74a3c44ac3c107904b15f3ddd4013131</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Office.Vendor Details</sys_name>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name>sc_cat_item_category_74a3c44ac3c107904b15f3ddd4013131</sys_update_name>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-25 12:14:58</sys_updated_on>
+    </sc_cat_item_category>
+</record_update>

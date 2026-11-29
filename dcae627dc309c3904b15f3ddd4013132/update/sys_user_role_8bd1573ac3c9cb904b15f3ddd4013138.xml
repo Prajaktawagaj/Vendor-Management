@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Can access/edit vendor records of which they are Vendor Manager </description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>OP2uI3JHaTG6MIXb7Pi9/j4KkyXBFRheTSd/JWf8MqA=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1904646_vendor_0.Vendor Manager</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>Vendor Manager</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>prajakta</sys_created_by>
+        <sys_created_on>2026-05-28 10:35:38</sys_created_on>
+        <sys_id>8bd1573ac3c9cb904b15f3ddd4013138</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1904646_vendor_0.Vendor Manager</sys_name>
+        <sys_package display_value="Vendor Management" source="x_1904646_vendor_0">dcae627dc309c3904b15f3ddd4013132</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vendor Management">dcae627dc309c3904b15f3ddd4013132</sys_scope>
+        <sys_update_name>sys_user_role_8bd1573ac3c9cb904b15f3ddd4013138</sys_update_name>
+        <sys_updated_by>prajakta</sys_updated_by>
+        <sys_updated_on>2026-05-28 10:35:38</sys_updated_on>
+    </sys_user_role>
+</record_update>
